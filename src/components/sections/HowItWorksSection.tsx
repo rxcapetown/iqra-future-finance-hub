@@ -8,7 +8,7 @@ export function HowItWorksSection() {
             How ChainSight Works
           </h2>
           <p className="text-xl text-slate-600 dark:text-slate-300">
-            Simple 3-step process to transform your risk management
+            Three steps, from buyer name to decision
           </p>
         </div>
         
@@ -17,9 +17,9 @@ export function HowItWorksSection() {
             <div className="w-16 h-16 bg-gradient-to-r from-blue-600 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
               <span className="text-2xl font-bold text-white">1</span>
             </div>
-            <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-3">Upload</h3>
+            <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-3">Tell us the order</h3>
             <p className="text-slate-600 dark:text-slate-300">
-              Connect your contracts, vendor data, and business documents to ChainSight's secure platform
+              Buyer, country, order value, production start and payment terms
             </p>
           </div>
 
@@ -27,9 +27,9 @@ export function HowItWorksSection() {
             <div className="w-16 h-16 bg-gradient-to-r from-purple-600 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-6">
               <span className="text-2xl font-bold text-white">2</span>
             </div>
-            <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-3">Analyze</h3>
+            <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-3">We check the buyer</h3>
             <p className="text-slate-600 dark:text-slate-300">
-              Our AI scans everything in real-time, cross-referencing global databases and risk indicators
+              AI-assisted research on the company and its market, reviewed before you see it
             </p>
           </div>
 
@@ -37,9 +37,9 @@ export function HowItWorksSection() {
             <div className="w-16 h-16 bg-gradient-to-r from-pink-600 to-red-600 rounded-full flex items-center justify-center mx-auto mb-6">
               <span className="text-2xl font-bold text-white">3</span>
             </div>
-            <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-3">Act</h3>
+            <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-3">Decide</h3>
             <p className="text-slate-600 dark:text-slate-300">
-              Receive instant alerts and actionable insights to mitigate risks before they impact your business
+              Get a verdict and the steps to protect yourself before you commit materials and capacity
             </p>
           </div>
         </div>

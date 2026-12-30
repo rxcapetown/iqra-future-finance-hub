@@ -31,7 +31,7 @@ export function Header() {
           onClick={() => scrollToSection('case-studies')}
           className="text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400"
         >
-          Case Studies
+          Case Study
         </Button>
         <Button
           variant="ghost"
