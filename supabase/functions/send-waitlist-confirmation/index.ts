@@ -35,7 +35,7 @@ const handler = async (req: Request): Promise<Response> => {
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; background-color: #f8fafc;">
           <div style="background: linear-gradient(135deg, #3b82f6, #8b5cf6); padding: 30px; border-radius: 12px; text-align: center; margin-bottom: 30px;">
             <h1 style="color: white; margin: 0; font-size: 28px; font-weight: bold;">Welcome to ChainSight!</h1>
-            <p style="color: rgba(255,255,255,0.9); margin: 10px 0 0 0; font-size: 16px;">AI-Powered Risk Intelligence for Global Trade</p>
+            <p style="color: rgba(255,255,255,0.9); margin: 10px 0 0 0; font-size: 16px;">Know your buyer before you ship</p>
           </div>
           
           <div style="background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
@@ -47,21 +47,10 @@ const handler = async (req: Request): Promise<Response> => {
 
             <div style="background: #f8fafc; border-left: 4px solid #3b82f6; padding: 20px; margin: 25px 0; border-radius: 0 8px 8px 0;">
               <h3 style="color: #1e293b; margin-top: 0; font-size: 18px; display: flex; align-items: center;">
-                💼 A Personal Note from Our CEO
+                💼 Why we are building this
               </h3>
-              <p style="color: #64748b; line-height: 1.6; font-style: italic; margin-bottom: 15px;">
-                "At ChainSight, we believe that powerful risk analytics and intelligent contract parsing shouldn't be exclusive to Fortune 500 companies. 
-                Our mission is to democratize AI-powered risk intelligence, making it accessible and cost-effective for businesses of all sizes.
-              </p>
-              <p style="color: #64748b; line-height: 1.6; font-style: italic; margin-bottom: 15px;">
-                Whether you're a growing startup navigating your first international contracts or an established enterprise looking to optimize your risk management, 
-                ChainSight is designed to be your intelligent partner in understanding and mitigating risks before they impact your bottom line.
-              </p>
               <p style="color: #64748b; line-height: 1.6; font-style: italic; margin-bottom: 0;">
-                Thank you for believing in our vision. Together, we're building the future of intelligent risk management."
-              </p>
-              <p style="color: #1e293b; font-weight: bold; margin: 15px 0 0 0; text-align: right;">
-                — Mashruf Habib, CEO & Founder
+                "Manufacturers often spend on materials and labour long before a customer pays. We are building ChainSight to help you decide whether to ship, and on what terms."
               </p>
             </div>
             
@@ -70,8 +59,8 @@ const handler = async (req: Request): Promise<Response> => {
               <ul style="color: #64748b; line-height: 1.6; padding-left: 20px;">
                 <li>You'll be among the first to access ChainSight Beta</li>
                 <li>We'll notify you as soon as early access is available</li>
-                <li>Get ready to transform your risk management with AI</li>
-                <li>Experience contract parsing that understands context, not just keywords</li>
+                <li>Tell us which buyer or market worries you most</li>
+                <li>Get a clear verdict on your buyer and terms</li>
               </ul>
             </div>
             
@@ -88,7 +77,7 @@ const handler = async (req: Request): Promise<Response> => {
             </div>
             
             <p style="color: #64748b; line-height: 1.6;">
-              We're working hard to bring you the most advanced AI-powered risk intelligence platform. Stay tuned for updates!
+              We're working hard to bring you buyer payment-risk checks for manufacturers. Stay tuned for updates!
             </p>
             
             <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 30px 0;">

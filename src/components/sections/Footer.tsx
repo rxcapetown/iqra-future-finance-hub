@@ -16,14 +16,14 @@ export function Footer() {
               </span>
             </div>
             <p className="text-slate-600 dark:text-slate-400 mb-4">
-              AI-powered risk intelligence for global trade
+              Buyer payment risk for manufacturers worldwide
             </p>
           </div>
         </div>
         
         <div className="border-t border-slate-200 dark:border-slate-700 mt-8 pt-8 text-center">
           <p className="text-slate-600 dark:text-slate-400 text-sm">
-            © 2025 ChainSight. AI-powered risk intelligence for global businesses.
+            © 2025 ChainSight. Know your buyer before you ship.
           </p>
         </div>
       </div>

@@ -8,10 +8,10 @@ export function ProblemSection() {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-slate-900 dark:text-white mb-4">
-            The Hidden Cost of Risk Blindspots
+            You make it. Will you get paid?
           </h2>
           <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
-            Global businesses lose billions annually from supply chain fraud, contract red flags, and vendor due diligence blindspots
+            Manufacturers often buy materials and run production weeks or months before the customer pays
           </p>
         </div>
         
@@ -21,9 +21,9 @@ export function ProblemSection() {
               <div className="w-12 h-12 bg-red-100 dark:bg-red-900 rounded-lg flex items-center justify-center mb-4">
                 <AlertTriangle className="w-6 h-6 text-red-600" />
               </div>
-              <h3 className="text-lg font-semibold text-slate-900 dark:text-white mb-2">Supply Chain Fraud</h3>
+              <h3 className="text-lg font-semibold text-slate-900 dark:text-white mb-2">Buyer failure</h3>
               <p className="text-slate-600 dark:text-slate-300 text-sm">
-                Companies like BHS collapsed due to hidden vendor relationships and fraudulent certifications that went undetected for years.
+                A customer enters insolvency while your goods are shipped or in production, and your invoice joins the queue of unsecured creditors.
               </p>
             </CardContent>
           </Card>
@@ -33,9 +33,9 @@ export function ProblemSection() {
               <div className="w-12 h-12 bg-yellow-100 dark:bg-yellow-900 rounded-lg flex items-center justify-center mb-4">
                 <FileText className="w-6 h-6 text-yellow-600" />
               </div>
-              <h3 className="text-lg font-semibold text-slate-900 dark:text-white mb-2">Contract Red Flags</h3>
+              <h3 className="text-lg font-semibold text-slate-900 dark:text-white mb-2">Exposed terms</h3>
               <p className="text-slate-600 dark:text-slate-300 text-sm">
-                Legal teams miss critical clauses and unfavorable terms buried in complex agreements, leading to costly disputes.
+                Open account and long payment periods leave you carrying the risk, with little to fall back on if the buyer stops paying.
               </p>
             </CardContent>
           </Card>
@@ -45,9 +45,9 @@ export function ProblemSection() {
               <div className="w-12 h-12 bg-orange-100 dark:bg-orange-900 rounded-lg flex items-center justify-center mb-4">
                 <Users className="w-6 h-6 text-orange-600" />
               </div>
-              <h3 className="text-lg font-semibold text-slate-900 dark:text-white mb-2">Vendor Bankruptcy</h3>
+              <h3 className="text-lg font-semibold text-slate-900 dark:text-white mb-2">Signals spread out</h3>
               <p className="text-slate-600 dark:text-slate-300 text-sm">
-                Sudden vendor failures disrupt supply chains when financial distress signals go unnoticed until it's too late.
+                Filings, store closures, leadership changes and late payments sit in different places, often in another country and language.
               </p>
             </CardContent>
           </Card>

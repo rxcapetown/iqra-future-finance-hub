@@ -1,133 +1,62 @@
+const timeline = [
+  { date: 'March 2015', event: 'BHS, a loss-making UK retailer, is sold for £1.', source: 'City A.M.', url: 'https://www.cityam.com/?p=2071806' },
+  { date: 'February-March 2016', event: 'BHS seeks deep rent cuts through a company voluntary arrangement, which creditors back.', source: 'IBTimes UK', url: 'https://www.ibtimes.co.uk/bhs-enters-administration-timeline-high-street-retailers-88-year-history-1556610' },
+  { date: 'March 2016', event: 'The arrangement papers show BHS needs new funding to keep trading.', source: 'Addleshaw Goddard', url: 'https://www.addleshawgoddard.com/globalassets/insights/retail-and-consumer/bang-goes-bhs.pdf' },
+  { date: '25 April 2016', event: 'BHS enters administration.', source: 'The Gazette', url: 'https://thegazette.co.uk/notice/2531126' },
+];
+
 export function CaseStudiesSection() {
   return (
     <section id="case-studies" className="py-16 px-6 bg-slate-50 dark:bg-slate-800">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-4">
-            Real-World Impact
-          </h2>
-          <p className="text-lg text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
-            See how ChainSight would have prevented major supply chain disasters and protected businesses from catastrophic losses.
+          <h2 className="text-3xl font-bold text-slate-900 dark:text-white mb-4">We have lived this</h2>
+          <p className="text-lg text-slate-600 dark:text-slate-300">
+            From our founder's own experience of the BHS collapse.
           </p>
         </div>
 
         <div className="bg-white dark:bg-slate-900 rounded-2xl p-8 shadow-lg">
-          <div className="mb-8">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-3 h-3 bg-red-500 rounded-full"></div>
-              <span className="text-sm font-medium text-red-600 dark:text-red-400 uppercase tracking-wide">
-                Case Study
-              </span>
-            </div>
-            <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-4">
-              How a Bangladeshi Garment Factory Lost £1.2 Million in the BHS Collapse — and How ChainSight Could Have Prevented It
-            </h3>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8 mb-8">
+          <div className="grid md:grid-cols-2 gap-6 mb-10">
             <div className="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
-              <h4 className="font-semibold text-slate-900 dark:text-white mb-3">The Situation</h4>
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-3">Before</h3>
               <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-400">
-                <li>• Mid-sized Bangladeshi garment factory</li>
-                <li>• $30M annual turnover, 1,800 employees</li>
-                <li>• BHS contributed 15% of annual revenue</li>
-                <li>• Large orders on Net 90 day payment terms</li>
+                <li>A family-run garment factory in Gazipur, Bangladesh</li>
+                <li>$30M annual turnover, 1,800 employees</li>
+                <li>BHS was a marquee client, about 15% of revenue</li>
+                <li>Large orders on 90-day payment terms, without credit insurance</li>
               </ul>
             </div>
-            
             <div className="bg-red-50 dark:bg-red-900/20 rounded-lg p-6">
-              <h4 className="font-semibold text-slate-900 dark:text-white mb-3">The Disaster</h4>
+              <h3 className="font-semibold text-slate-900 dark:text-white mb-3">After</h3>
               <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-400">
-                <li>• April 25, 2016: BHS filed for bankruptcy</li>
-                <li>• £1.2M worth of goods never paid for</li>
-                <li>• 350 workers laid off</li>
-                <li>• Factory nearly bankrupted overnight</li>
-              </ul>
-            </div>
-            
-            <div className="bg-green-50 dark:bg-green-900/20 rounded-lg p-6">
-              <h4 className="font-semibold text-slate-900 dark:text-white mb-3">ChainSight Solution</h4>
-              <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-400">
-                <li>• Real-time financial health monitoring</li>
-                <li>• Early bankruptcy risk alerts</li>
-                <li>• Contract risk analysis</li>
-                <li>• WhatsApp/email warnings in local language</li>
+                <li>BHS entered administration in April 2016</li>
+                <li>£1.2M of goods never paid for</li>
+                <li>350 workers laid off</li>
+                <li>The factory was nearly bankrupted</li>
               </ul>
             </div>
           </div>
 
-          <div className="space-y-6">
-            <div>
-              <h4 className="text-xl font-semibold text-slate-900 dark:text-white mb-3">Background</h4>
-              <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
-                In the early 2010s, British Home Stores (BHS) was a legacy high-street retail brand in the UK with over 160 stores. Despite struggling financially, it continued placing large garment orders with manufacturers in Bangladesh. One such supplier was a family-run factory in Gazipur that had built BHS as a marquee client, contributing 15% of their annual revenue.
-              </p>
-            </div>
+          <h3 className="text-lg font-semibold text-slate-900 dark:text-white mb-4">What was public at the time</h3>
+          <ol className="space-y-6 border-l-2 border-blue-200 dark:border-blue-800 pl-6">
+            {timeline.map((item) => (
+              <li key={item.date}>
+                <p className="text-sm font-semibold text-blue-600 dark:text-blue-400">{item.date}</p>
+                <p className="text-slate-700 dark:text-slate-300">{item.event}</p>
+                <a href={item.url} target="_blank" rel="noopener noreferrer" className="text-xs text-slate-500 underline">
+                  {item.source}
+                </a>
+              </li>
+            ))}
+          </ol>
 
-            <div>
-              <h4 className="text-xl font-semibold text-slate-900 dark:text-white mb-3">Where It Went Wrong</h4>
-              <div className="grid md:grid-cols-2 gap-6">
-                <div>
-                  <h5 className="font-medium text-slate-900 dark:text-white mb-2">Structural Failures:</h5>
-                  <ul className="space-y-1 text-slate-600 dark:text-slate-400">
-                    <li>• No real-time financial monitoring of BHS</li>
-                    <li>• Missing credit insurance and risk clauses</li>
-                    <li>• No early warning system for client distress</li>
-                    <li>• One-way visibility with no risk scoring</li>
-                  </ul>
-                </div>
-                <div>
-                  <h5 className="font-medium text-slate-900 dark:text-white mb-2">Warning Signs Missed:</h5>
-                  <ul className="space-y-1 text-slate-600 dark:text-slate-400">
-                    <li>• Mounting pension liabilities</li>
-                    <li>• Store closures across the UK</li>
-                    <li>• Board member resignations</li>
-                    <li>• Delayed payments to other suppliers</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-6">
-              <h4 className="text-xl font-semibold text-slate-900 dark:text-white mb-3">How ChainSight Would Have Prevented This</h4>
-              
-              <div className="grid md:grid-cols-2 gap-6">
-                <div>
-                  <h5 className="font-medium text-blue-900 dark:text-blue-100 mb-2">🚨 Early Warning System</h5>
-                  <p className="text-sm text-slate-600 dark:text-slate-400 mb-3">
-                    ChainSight would have flagged BHS's deteriorating financial health weeks before bankruptcy, monitoring pension contributions, store closures, and board changes.
-                  </p>
-                  
-                  <h5 className="font-medium text-blue-900 dark:text-blue-100 mb-2">📱 Instant Alerts</h5>
-                  <p className="text-sm text-slate-600 dark:text-slate-400">
-                    Factory owner receives WhatsApp alert in Bengali: "⚠️ URGENT: Your client BHS is experiencing financial distress. Consider halting production or requiring payment guarantees."
-                  </p>
-                </div>
-                
-                <div>
-                  <h5 className="font-medium text-blue-900 dark:text-blue-100 mb-2">📄 Contract Intelligence</h5>
-                  <p className="text-sm text-slate-600 dark:text-slate-400 mb-3">
-                    AI analysis would have identified missing safeguards like force majeure clauses and payment guarantees, suggesting real-time contract modifications.
-                  </p>
-                  
-                  <h5 className="font-medium text-blue-900 dark:text-blue-100 mb-2">🌐 Global Risk Network</h5>
-                  <p className="text-sm text-slate-600 dark:text-slate-400">
-                    Anonymous risk data from other BHS suppliers worldwide would have provided cross-border warnings about payment delays.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-slate-100 dark:bg-slate-700 rounded-lg p-6 text-center">
-              <h4 className="text-lg font-semibold text-slate-900 dark:text-white mb-2">The Bottom Line</h4>
-              <p className="text-slate-600 dark:text-slate-400">
-                One intelligent alert could have saved £1.2 million and 350 jobs. In today's volatile trade environment, 
-                information isn't just power—it's protection.
-              </p>
-              <p className="text-sm text-blue-600 dark:text-blue-400 mt-2 font-medium">
-                ChainSight is building that shield.
-              </p>
-            </div>
+          <div className="mt-8 bg-blue-50 dark:bg-blue-900/20 rounded-lg p-6">
+            <h3 className="text-lg font-semibold text-slate-900 dark:text-white mb-2">What a supplier could have done</h3>
+            <p className="text-slate-600 dark:text-slate-400">
+              Before taking the next order: ask for a deposit or letter of credit, check credit insurance cover,
+              shorten payment terms, or limit how much was owed at any one time.
+            </p>
           </div>
         </div>
       </div>

@@ -10,31 +10,31 @@ export function HeroSection() {
         <div className="space-y-8">
           <div className="space-y-6">
             <Badge variant="secondary" className="bg-blue-100 text-blue-700 dark:bg-blue-900 dark:text-blue-300">
-              AI-Powered Risk Intelligence Platform
+              Buyer payment risk for manufacturers
             </Badge>
             
             <h1 className="text-5xl lg:text-6xl font-bold leading-tight bg-gradient-to-r from-slate-900 via-blue-900 to-purple-900 dark:from-white dark:via-blue-100 dark:to-purple-100 bg-clip-text text-transparent">
-              AI-Powered Risk Intelligence
-              <span className="block text-blue-600 dark:text-blue-400">for Global Trade</span>
+              Know your buyer
+              <span className="block text-blue-600 dark:text-blue-400">before you ship.</span>
             </h1>
             
             <p className="text-xl text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-              ChainSight acts as your virtual Chief Risk Officer—scanning contracts, vendors, and global events to flag risks before they cost you.
+              ChainSight is being built for manufacturers anywhere that sell on credit: a payment-risk check on your customer, with clear next steps before you start production.
             </p>
           </div>
 
           <div className="flex flex-wrap gap-4 text-sm text-slate-600 dark:text-slate-400">
             <div className="flex items-center gap-2">
               <FileText className="w-4 h-4 text-blue-600" />
-              <span>AI Contract Parsing</span>
+              <span>Buyer payment risk</span>
             </div>
             <div className="flex items-center gap-2">
               <Shield className="w-4 h-4 text-green-600" />
-              <span>Vendor Health Scoring</span>
+              <span>Ship or hold verdict</span>
             </div>
             <div className="flex items-center gap-2">
               <AlertTriangle className="w-4 h-4 text-red-600" />
-              <span>Real-time Risk Alerts</span>
+              <span>Ways to protect the order</span>
             </div>
           </div>
 
@@ -47,7 +47,7 @@ export function HeroSection() {
             {/* Risk Dashboard Mockup */}
             <div className="space-y-6">
               <div className="flex items-center justify-between">
-                <h3 className="text-lg font-semibold text-slate-900 dark:text-white">Risk Dashboard</h3>
+                <h3 className="text-lg font-semibold text-slate-900 dark:text-white">Order check (illustrative)</h3>
                 <div className="flex space-x-2">
                   <div className="w-3 h-3 bg-red-400 rounded-full"></div>
                   <div className="w-3 h-3 bg-yellow-400 rounded-full"></div>
@@ -58,26 +58,26 @@ export function HeroSection() {
               <div className="space-y-4">
                 <div className="bg-red-50 dark:bg-red-900/20 rounded-lg p-4 border border-red-200 dark:border-red-800">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-sm font-medium text-red-700 dark:text-red-300">High Risk Vendor</span>
-                    <Badge className="bg-red-100 text-red-700 dark:bg-red-900 dark:text-red-300">Critical</Badge>
+                    <span className="text-sm font-medium text-red-700 dark:text-red-300">Buyer signals</span>
+                    <Badge className="bg-red-100 text-red-700 dark:bg-red-900 dark:text-red-300">Warning</Badge>
                   </div>
-                  <div className="text-xs text-red-600 dark:text-red-400">Supplier ABC - Financial distress detected</div>
+                  <div className="text-xs text-red-600 dark:text-red-400">Sample buyer: late payments and store closures reported</div>
                 </div>
                 
                 <div className="bg-yellow-50 dark:bg-yellow-900/20 rounded-lg p-4 border border-yellow-200 dark:border-yellow-800">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-sm font-medium text-yellow-700 dark:text-yellow-300">Contract Red Flag</span>
-                    <Badge className="bg-yellow-100 text-yellow-700 dark:bg-yellow-900 dark:text-yellow-300">Medium</Badge>
+                    <span className="text-sm font-medium text-yellow-700 dark:text-yellow-300">Your terms</span>
+                    <Badge className="bg-yellow-100 text-yellow-700 dark:bg-yellow-900 dark:text-yellow-300">Exposed</Badge>
                   </div>
-                  <div className="text-xs text-yellow-600 dark:text-yellow-400">Unusual payment terms identified</div>
+                  <div className="text-xs text-yellow-600 dark:text-yellow-400">90 days on open account, no cover in place</div>
                 </div>
                 
                 <div className="bg-green-50 dark:bg-green-900/20 rounded-lg p-4 border border-green-200 dark:border-green-800">
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-sm font-medium text-green-700 dark:text-green-300">Geopolitical Monitor</span>
-                    <Badge className="bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300">Stable</Badge>
+                    <span className="text-sm font-medium text-green-700 dark:text-green-300">Suggested next step</span>
+                    <Badge className="bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300">Protect</Badge>
                   </div>
-                  <div className="text-xs text-green-600 dark:text-green-400">All regions monitoring normal</div>
+                  <div className="text-xs text-green-600 dark:text-green-400">Ask for a deposit, letter of credit or credit insurance</div>
                 </div>
               </div>
             </div>

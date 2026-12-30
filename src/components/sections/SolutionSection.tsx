@@ -8,10 +8,10 @@ export function SolutionSection() {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-slate-900 dark:text-white mb-4">
-            Your Virtual Chief Risk Officer
+            One question: should you ship this order?
           </h2>
           <p className="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
-            ChainSight's AI continuously monitors your business ecosystem to identify and flag risks before they become costly disruptions
+            A verdict on your buyer and your terms: ship, ship with protection, or hold
           </p>
         </div>
         
@@ -23,9 +23,9 @@ export function SolutionSection() {
                   <FileText className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">AI Contract Parsing</h3>
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Buyer check</h3>
                   <p className="text-slate-600 dark:text-slate-300">
-                    Automatically extract key terms, identify unusual clauses, and flag potential legal risks in seconds
+                    Public filings, news and other warning signs on your customer, pulled into one report with sources
                   </p>
                 </div>
               </div>
@@ -39,9 +39,9 @@ export function SolutionSection() {
                   <TrendingUp className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Vendor Health Scoring</h3>
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Clear verdict</h3>
                   <p className="text-slate-600 dark:text-slate-300">
-                    Real-time financial health monitoring and predictive analytics for all your suppliers and partners
+                    Ship, protect or hold, with the reasons written in plain language
                   </p>
                 </div>
               </div>
@@ -55,9 +55,9 @@ export function SolutionSection() {
                   <AlertTriangle className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Red Flag Detection</h3>
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Protection options</h3>
                   <p className="text-slate-600 dark:text-slate-300">
-                    Advanced pattern recognition to identify fraud indicators, compliance violations, and operational risks
+                    Deposits, letters of credit, credit insurance, factoring or shorter terms, matched to the order
                   </p>
                 </div>
               </div>
@@ -71,9 +71,9 @@ export function SolutionSection() {
                   <Globe className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Geopolitical Risk Alerts</h3>
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">Change alerts</h3>
                   <p className="text-slate-600 dark:text-slate-300">
-                    Stay ahead of regulatory changes, sanctions, and political events that could impact your operations
+                    Planned alerts when something material changes on a buyer you follow
                   </p>
                 </div>
               </div>

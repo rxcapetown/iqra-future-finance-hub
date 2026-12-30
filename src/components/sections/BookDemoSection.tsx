@@ -9,7 +9,7 @@ export function BookDemoSection() {
             See ChainSight in Action
           </h2>
           <p className="text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
-            Get a personalized demo tailored to your business needs. Discover how ChainSight can help you identify and mitigate supply chain risks before they impact your operations.
+            Get a personalized demo tailored to your business needs. See how a buyer check could work on your own customers and payment terms.
           </p>
         </div>
         
@@ -32,7 +32,7 @@ export function BookDemoSection() {
               <span className="text-2xl">🔍</span>
             </div>
             <h4 className="font-semibold text-slate-900 dark:text-white mb-1">Live Walkthrough</h4>
-            <p className="text-sm text-slate-600 dark:text-slate-400">See real-time risk detection in action</p>
+            <p className="text-sm text-slate-600 dark:text-slate-400">Walk through a sample buyer check</p>
           </div>
           
           <div className="text-center">
@@ -40,7 +40,7 @@ export function BookDemoSection() {
               <span className="text-2xl">⚡</span>
             </div>
             <h4 className="font-semibold text-slate-900 dark:text-white mb-1">Custom Use Cases</h4>
-            <p className="text-sm text-slate-600 dark:text-slate-400">Tailored to your industry and needs</p>
+            <p className="text-sm text-slate-600 dark:text-slate-400">Your products, markets and terms</p>
           </div>
           
           <div className="text-center">
@@ -48,7 +48,7 @@ export function BookDemoSection() {
               <span className="text-2xl">💡</span>
             </div>
             <h4 className="font-semibold text-slate-900 dark:text-white mb-1">Expert Insights</h4>
-            <p className="text-sm text-slate-600 dark:text-slate-400">Get answers from our risk specialists</p>
+            <p className="text-sm text-slate-600 dark:text-slate-400">Get answers from our team</p>
           </div>
         </div>
       </div>

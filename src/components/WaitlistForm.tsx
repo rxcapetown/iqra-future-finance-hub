@@ -154,10 +154,15 @@ export function WaitlistForm({ variant = 'default' }: WaitlistFormProps) {
           <SelectValue placeholder="Select your region" />
         </SelectTrigger>
         <SelectContent>
-          <SelectItem value="mena">MENA</SelectItem>
-          <SelectItem value="south-asia">South Asia</SelectItem>
+          <SelectItem value="north-america">North America</SelectItem>
+          <SelectItem value="latin-america">Latin America</SelectItem>
+          <SelectItem value="europe">Europe</SelectItem>
+          <SelectItem value="middle-east">Middle East</SelectItem>
           <SelectItem value="africa">Africa</SelectItem>
-          <SelectItem value="other">Other</SelectItem>
+          <SelectItem value="south-asia">South Asia</SelectItem>
+          <SelectItem value="southeast-asia">Southeast Asia</SelectItem>
+          <SelectItem value="east-asia">East Asia</SelectItem>
+          <SelectItem value="oceania">Oceania</SelectItem>
         </SelectContent>
       </Select>
       
